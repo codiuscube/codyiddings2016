@@ -255,4 +255,4 @@ legend small { font-weight: 400; opacity: .75; }
 .car-dots i.on { background: #fff; transform: scale(1.3); }
 @media (hover: none) { .nav { display: none; } }
 
-.fact a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.fact a, .paper p a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
