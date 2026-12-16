@@ -614,6 +614,176 @@
         }
       }
 
+      /* ── recent work — case study cards in a side-scrolling row ──────────── */
+      .work {
+        padding: 72px 0 24px;
+        position: relative;
+        z-index: 1;
+      }
+      .work-head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .work-head .eyebrow {
+        margin-bottom: 14px;
+      }
+      .work-head .sec-title {
+        margin: 0;
+      }
+      .work-nav {
+        display: flex;
+        gap: 10px;
+        flex: none;
+      }
+      .work-nav[hidden] {
+        display: none;
+      }
+      .work-nav button {
+        width: 46px;
+        height: 46px;
+        padding: 0;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--blue);
+        border-radius: 6px;
+        background: transparent;
+        color: var(--blue);
+        cursor: pointer;
+        transition: background 0.18s ease;
+      }
+      .work-nav button:hover {
+        background: var(--wash);
+      }
+      .work-nav button[aria-disabled="true"] {
+        border-color: var(--line);
+        color: var(--muted);
+        background: transparent;
+        cursor: default;
+      }
+      /* full-bleed, but the first card lines up with the page column */
+      .work-track {
+        --edge: max(28px, calc(50% - var(--max) / 2 + 28px));
+        list-style: none;
+        margin: 0;
+        padding: 30px var(--edge) 36px;
+        scroll-padding-inline: var(--edge);
+        display: flex;
+        gap: 24px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+      }
+      .work-track::-webkit-scrollbar {
+        display: none;
+      }
+      .work-track:focus-visible {
+        outline-offset: -3px;
+      }
+      .case {
+        flex: 0 0 min(440px, 84vw);
+        scroll-snap-align: start;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .case-img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-bottom: 1px solid var(--line);
+        background: var(--wash);
+      }
+      .case-body {
+        padding: 22px 24px 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .case h3 {
+        font-size: 22px;
+        font-weight: 600;
+        margin: 0 0 8px;
+      }
+      .case h3 a {
+        text-decoration: none;
+      }
+      .case h3 a:hover {
+        color: var(--blue);
+        text-decoration: underline;
+      }
+      .case .tags {
+        list-style: none;
+        margin: 4px 0 20px;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .case .tags li {
+        padding: 3px 9px;
+        border-radius: 4px;
+        background: var(--wash);
+        color: var(--blue-deep);
+        font-family: "Instrument Sans", sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.5;
+        white-space: nowrap;
+      }
+      .case dl {
+        margin: 0;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 8px 16px;
+        font-size: 16px;
+        line-height: 1.5;
+        color: var(--slate);
+      }
+      .case dt {
+        font-family: "Instrument Sans", sans-serif;
+        font-weight: 600;
+        color: var(--ink);
+      }
+      .case dd {
+        margin: 0;
+        text-wrap: pretty;
+      }
+      /* client quote at the bottom of every card */
+      .case dl {
+        margin-bottom: 22px;
+      }
+      .case .quote {
+        margin: 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 16px;
+        line-height: 1.5;
+        min-height: 110px;
+        box-sizing: border-box;
+      }
+      .case .quote blockquote {
+        margin: 0;
+        color: var(--ink);
+        text-wrap: pretty;
+      }
+      .case .quote figcaption {
+        margin-top: 6px;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .work-track {
+          scroll-behavior: auto;
+        }
+      }
+
       /* ── about ───────────────────────────────────────────────────────────── */
       /* top padding lives on .about-top, not the section, so the river rail
    spans the section-to-section boundary without a gap */
@@ -1191,6 +1361,152 @@
         </div>
       </section>
 
+      <section class="work" id="work" aria-labelledby="work-h">
+        <div class="wrap work-head">
+          <div>
+            <p class="eyebrow">Recent work</p>
+            <h2 class="sec-title" id="work-h">Easier to run, yours to keep.</h2>
+          </div>
+          <div class="work-nav" hidden>
+            <button type="button" data-dir="-1" aria-label="Previous project">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 9H3M8 4 3 9l5 5" /></svg>
+            </button>
+            <button type="button" data-dir="1" aria-label="Next project">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" /></svg>
+            </button>
+          </div>
+        </div>
+        <ul class="work-track" tabindex="0" aria-labelledby="work-h">
+          <li class="case">
+            <img class="case-img" src="/img/work-makeshapes.webp" width="960" height="540" loading="lazy" decoding="async" alt="Makeshapes home page, headed Group learning delivery for the modern workplace." />
+            <div class="case-body">
+              <h3><a href="https://makeshapes.com" target="_blank" rel="noopener">Makeshapes website</a></h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>Website</li>
+                <li>Migration</li>
+                <li>SEO</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>Webflow, with yearly hosting and workspace plans.</dd>
+                <dt>Now</dt>
+                <dd>A fast static site Makeshapes owns outright, including the SEO, blog and podcast.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;It's finished and it's better than what we had&hellip; it's impacting my work&hellip; and I'm so grateful for it.&rdquo;</blockquote>
+                <figcaption>Mike Courian, co-founder, Makeshapes</figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="case">
+            <img class="case-img" src="/img/work-reddoor.webp" width="960" height="540" loading="lazy" decoding="async" alt="Red Door Taxes home page, headed Tax preparation, bookkeeping, and planning in New Braunfels." />
+            <div class="case-body">
+              <h3><a href="https://www.reddoortaxes.com" target="_blank" rel="noopener">Red Door Taxes website</a></h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>Website</li>
+                <li>Design</li>
+                <li>Migration</li>
+                <li>SEO</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>Webflow hosting every year, plus an hourly fee for any change.</dd>
+                <dt>Now</dt>
+                <dd>The same site in the firm's own accounts, where Ryan can edit it directly.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;Cody helped me go from a small update to my website taking a half a day, to every update taking me just a few minutes.&rdquo;</blockquote>
+                <figcaption>Ryan Voight, President, Red Door Taxes</figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="case">
+            <img class="case-img" src="/img/work-automation.svg" width="960" height="540" loading="lazy" decoding="async" alt="Abstract diagram of an automated workflow: connected steps across five colored lanes, ending in a check mark." />
+            <div class="case-body">
+              <h3>Red Door Taxes automation</h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>Automation</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>Routine internal steps, done by hand every time.</dd>
+                <dt>Now</dt>
+                <dd>Internal processes modernized, with the routine steps automated to save time.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;I'm so pleased that I'm actively coordinating with Cody to find more business processes he can help me upgrade and automate.&rdquo;</blockquote>
+                <figcaption>Ryan Voight, President, Red Door Taxes</figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="case">
+            <img class="case-img" src="/img/work-packery.webp" width="960" height="540" loading="lazy" decoding="async" alt="Packery Surf Cam home page, with the live cam beside the daily surf report." />
+            <div class="case-body">
+              <h3><a href="https://packerysurfcam.com" target="_blank" rel="noopener">Packery Surf Cam website</a></h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>Website</li>
+                <li>Design</li>
+                <li>Project management</li>
+                <li>Automation</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>WordPress upkeep every month, plus an hourly fee for any change.</dd>
+                <dt>Now</dt>
+                <dd>Greg posts his own reports, sponsors and photos by telling Claude what to change.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;I've eliminated monthly website management fees, streamlined operations, and gained greater control over my business.&rdquo;</blockquote>
+                <figcaption>Greg Mills, owner, Packery Surf Cam</figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="case">
+            <img class="case-img" src="/img/work-wavewire.webp" width="960" height="540" loading="lazy" decoding="async" alt="Two Wave Wire iPhone screens for Swamis: the forecast and tide, and a saved alert." />
+            <div class="case-body">
+              <h3><a href="https://apps.apple.com/us/app/wave-wire/id6758588641" target="_blank" rel="noopener">Wave Wire app</a></h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>iOS app</li>
+                <li>Design</li>
+                <li>Product</li>
+                <li>Website</li>
+                <li>Automation</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>Checking the forecast over and over, hoping to catch the good window.</dd>
+                <dt>Now</dt>
+                <dd>Set your swell, wind and tide for a spot, and your phone tells you when they line up.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;I built this for me and a friend to get notifications when spots are firing. It's now super easy to know when my local is good.&rdquo;</blockquote>
+                <figcaption>Cody Iddings</figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="case">
+            <img class="case-img" src="/img/work-kings.webp" width="960" height="540" loading="lazy" decoding="async" alt="King's Community Church home page, with cut-out photos of the band and families." />
+            <div class="case-body">
+              <h3><a href="https://kingscommunity.ch" target="_blank" rel="noopener">King's Community Church website</a></h3>
+              <ul class="tags" aria-label="Type of work">
+                <li>Website</li>
+                <li>Project management</li>
+              </ul>
+              <dl>
+                <dt>Before</dt>
+                <dd>A locked-in WordPress template that was hard to update.</dd>
+                <dt>Now</dt>
+                <dd>A custom site the church staff edit themselves, live in about a minute.</dd>
+              </dl>
+              <figure class="quote">
+                <blockquote>&ldquo;From beginning to end, he was professional, helpful and guided us with such expertise.&rdquo;</blockquote>
+                <figcaption>Christina Enfield, Executive Director</figcaption>
+              </figure>
+            </div>
+          </li>
+        </ul>
+      </section>
+
       <section class="about" id="about" aria-labelledby="about-h">
         <div class="about-top">
           <!-- the river resurfaces: in from the RIGHT edge beside the text,
@@ -1607,6 +1923,30 @@
           }
         ]
       }
+    </script>
+    <script>
+      // Recent work arrows: move one card at a time. Without this script the
+      // row still scrolls and swipes; the arrows just stay hidden.
+      (() => {
+        const track = document.querySelector(".work-track");
+        const nav = document.querySelector(".work-nav");
+        const [prev, next] = nav.querySelectorAll("button");
+        const update = () => {
+          const max = track.scrollWidth - track.clientWidth;
+          nav.hidden = max < 2;
+          prev.setAttribute("aria-disabled", track.scrollLeft < 2);
+          next.setAttribute("aria-disabled", track.scrollLeft > max - 2);
+        };
+        nav.addEventListener("click", (e) => {
+          const b = e.target.closest("button");
+          if (!b) return;
+          const [a, c] = track.children;
+          track.scrollBy({ left: b.dataset.dir * (c.offsetLeft - a.offsetLeft) });
+        });
+        track.addEventListener("scroll", update, { passive: true });
+        addEventListener("resize", update);
+        update();
+      })();
     </script>
   </body>
 </html>
