@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Unlisted: shared by link only. Not in the sitemap, llms.txt or any
+         link on the site, and kept out of search results. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <title>Selected product work · Cody Iddings</title>
+    <meta
+      name="description"
+      content="Product and UX work by Cody Iddings: Sharetank at Z Energy, the Wave Wire iPhone app, Makeshapes, and recent websites."
+    />
+    <meta name="theme-color" content="#FBFAF6" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* ── fonts (same self-hosted files as the home page) ─────────────────── */
+      @font-face {
+        font-family: "Instrument Sans";
+        font-style: normal;
+        font-weight: 400 700;
+        font-stretch: 100%;
+        font-display: swap;
+        src: url(/fonts/instrument-sans-latin.woff2) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Instrument Sans";
+        font-style: normal;
+        font-weight: 400 700;
+        font-stretch: 100%;
+        font-display: swap;
+        src: url(/fonts/instrument-sans-latin-ext.woff2) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: "Karla";
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url(/fonts/karla-latin.woff2) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "Karla";
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url(/fonts/karla-latin-ext.woff2) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: "Slackside One";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url(/fonts/slackside-one-latin.woff2) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+      /* ── tokens (from the home page) ─────────────────────────────────────── */
+      :root {
+        --blue: #0e58d1;
+        --blue-deep: #0a3c91;
+        --ink: #0b1220;
+        --slate: #5b6779;
+        --muted: #6b7385;
+        --line: #e2e0d8;
+        --wash: #eef3fc;
+        --paper: #fbfaf6;
+        --sun: #ede719;
+        --teal: #2fb8a3;
+        --max: 1120px;
+        color-scheme: light;
+      }
+      * { box-sizing: border-box; min-width: 0; }
+      html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Karla", system-ui, -apple-system, sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+        overflow-x: clip;
+      }
+      h1, h2, h3, .disp {
+        font-family: "Instrument Sans", system-ui, sans-serif;
+        letter-spacing: -0.025em;
+        line-height: 1.05;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h3 { font-size: clamp(20px, 2vw, 24px); font-weight: 600; line-height: 1.2; }
+      p { margin: 0 0 1em; max-width: 66ch; text-wrap: pretty; }
+      a { color: inherit; }
+      img { max-width: 100%; height: auto; display: block; }
+      figure { margin: 0; }
+      .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+      .eyebrow {
+        font-family: "Instrument Sans", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--blue);
+        margin: 0 0 18px;
+      }
+      .sec-title { font-size: clamp(30px, 4.2vw, 46px); font-weight: 600; max-width: 22ch; }
+      .lede { font-size: 19px; color: var(--slate); max-width: 56ch; margin: 22px 0 0; }
+      .muted { color: var(--slate); }
+      .small { font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+      .cap { font-size: 14.5px; color: var(--muted); line-height: 1.5; margin-top: 10px; }
+      .sub { margin: clamp(48px, 6vw, 72px) 0 18px; }
+      .shot { border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+      .hand {
+        font-family: "Slackside One", "Bradley Hand", "Segoe Print", cursive;
+        font-variant-ligatures: none;
+        letter-spacing: -0.075em;
+        word-spacing: 0.05em;
+      }
+      :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+      ::selection { background: var(--sun); color: var(--ink); }
+
+      /* ── brand row, as on the home page ──────────────────────────────────── */
+      .brand { padding: 24px 0 0; }
+      .mark {
+        font-family: "Instrument Sans", sans-serif;
+        font-weight: 700;
+        font-size: 17px;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .logo { width: auto; height: 24px; flex: none; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: var(--blue);
+        color: #fff;
+        text-decoration: none;
+        font-family: "Instrument Sans", sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        padding: 12px 20px;
+        border-radius: 6px;
+        transition: background 0.18s ease, transform 0.18s ease;
+      }
+      .btn:hover { background: var(--blue-deep); transform: translateY(-1px); }
+
+      /* ── hero ────────────────────────────────────────────────────────────── */
+      .hero { padding: 72px 0 56px; position: relative; }
+      .hero:before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background-image: linear-gradient(var(--wash) 1px, transparent 1px);
+        background-size: 100% 34px;
+        opacity: 0.7;
+        -webkit-mask-image: linear-gradient(180deg, #000, transparent 80%);
+        mask-image: linear-gradient(180deg, #000, transparent 80%);
+      }
+      .hero .wrap { position: relative; }
+      .hero h1 { font-size: clamp(40px, 6.3vw, 72px); font-weight: 600; max-width: 16ch; }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--blue);
+        background-image: linear-gradient(var(--sun), var(--sun));
+        background-repeat: no-repeat;
+        background-position: 0 0.86em;
+        background-size: 100% 0.17em;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+      }
+      .toc { list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+      .toc a {
+        display: block;
+        height: 100%;
+        text-decoration: none;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px 18px;
+        transition: border-color 0.18s ease, transform 0.18s ease;
+      }
+      .toc a:hover { border-color: var(--blue); transform: translateY(-1px); }
+      .toc b { display: block; font-family: "Instrument Sans", sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -0.02em; }
+      .toc span { display: block; font-size: 15px; color: var(--slate); line-height: 1.4; margin-top: 2px; }
+
+      /* sticky section links */
+      .jump { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+      .jump .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-top: 8px; padding-bottom: 8px; }
+      .jump a { flex: none; text-decoration: none; font-family: "Instrument Sans", sans-serif; font-weight: 600; font-size: 15px; padding: 9px 12px; border-radius: 6px; }
+      .jump a:hover { background: var(--wash); color: var(--blue-deep); }
+
+      /* ── sections ────────────────────────────────────────────────────────── */
+      .sec { padding: clamp(64px, 8vw, 104px) 0; border-top: 1px solid var(--line); }
+      .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(28px, 4vw, 56px); align-items: start; }
+      .tags { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+      .tags li { padding: 3px 9px; border-radius: 4px; background: var(--wash); color: var(--blue-deep); font-family: "Instrument Sans", sans-serif; font-size: 13px; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 22px 24px; }
+      .card h3 { margin-bottom: 8px; }
+      .card p { font-size: 16px; color: var(--slate); margin: 0; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+
+      /* background */
+      .roles { border-top: 1px solid var(--line); }
+      .role { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .role b { font-family: "Instrument Sans", sans-serif; font-weight: 600; }
+      .role span { color: var(--slate); font-size: 16px; }
+      .role.now b { color: var(--blue); }
+
+      /* sharetank */
+      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); margin: 8px 0 0; padding: 0; list-style: none; border-top: 3px solid var(--blue); }
+      .steps li { padding: 18px 16px 0 0; position: relative; }
+      .steps li::before { content: ""; position: absolute; top: -9px; left: 0; width: 15px; height: 15px; border-radius: 50%; background: var(--paper); border: 3px solid var(--blue); }
+      .steps li:last-child::before { background: var(--blue); }
+      .steps b { display: block; font-family: "Instrument Sans", sans-serif; font-size: 13px; font-weight: 600; color: var(--blue); }
+      .steps strong { display: block; font-family: "Instrument Sans", sans-serif; font-weight: 600; font-size: 18px; margin: 2px 0 4px; }
+      .steps span { display: block; font-size: 15px; color: var(--slate); line-height: 1.45; }
+      .dec { display: grid; gap: 12px; }
+      .dec .row, .dec .lbl { display: grid; grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr); gap: 12px; }
+      .dec .lbl { font-family: "Instrument Sans", sans-serif; font-size: 13px; font-weight: 600; color: var(--muted); }
+      .dec .q { padding: 16px 18px; border-radius: 8px; font-size: 16px; line-height: 1.45; }
+      .dec .old { background: #fff; border: 1px dashed var(--line); color: var(--slate); }
+      .dec .new { background: var(--wash); font-weight: 700; }
+      .dec .new small { display: block; font-weight: 400; color: var(--slate); margin-top: 6px; font-size: 15px; }
+      .dec .arr { display: grid; place-items: center; color: var(--blue); font-weight: 700; font-size: 20px; }
+      .card ul { margin: 8px 0 0; padding-left: 18px; font-size: 16px; color: var(--slate); }
+      .card li { margin-bottom: 6px; }
+      .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 1px; }
+      .result { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 24px; align-items: center; }
+      .big { font-family: "Instrument Sans", sans-serif; font-size: clamp(56px, 8vw, 96px); font-weight: 600; line-height: 0.95; color: var(--blue); letter-spacing: -0.04em; }
+      .bars { display: grid; gap: 10px; margin-top: 14px; }
+      .bar { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: center; font-size: 15px; }
+      .bar div { height: 22px; border-radius: 4px; background: var(--line); }
+      .bar div.on { background: var(--blue); }
+      blockquote.q { margin: 0; padding: 22px 24px; border-left: 4px solid var(--sun); background: #fff; border-radius: 0 8px 8px 0; font-size: 19px; line-height: 1.5; }
+      blockquote.q cite { display: block; font-style: normal; font-size: 14.5px; color: var(--muted); margin-top: 10px; }
+
+      /* wave wire: the dark band, like the quote band on the home page */
+      .ww { background: var(--ink); color: #fff; border-top: 0; }
+      .ww .eyebrow { color: #3ddc84; }
+      .ww .sec-title { color: #fff; }
+      .ww .lede { color: #fff; }
+      .ww p, .ww .card p { color: #b8c2d6; }
+      .ww .cap, .ww .small { color: #8994ab; }
+      .ww .tags li { background: #16233d; color: #a9c6ff; }
+      .ww .card { background: #121a2c; border-color: #1f2b45; }
+      .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 2vw, 24px); }
+      .shots img { border-radius: clamp(14px, 2.4vw, 30px); border: 1px solid #1f2b45; }
+      .tiers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .tiers span { font: 700 14px ui-monospace, "SF Mono", Menlo, monospace; padding: 5px 11px; border-radius: 6px; background: #0b1220; border: 1px solid #23304b; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.92em; }
+      .pipe { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); list-style: none; padding: 0; margin: 0; }
+      .pipe li { padding: 18px 18px 18px 0; border-top: 2px solid #3ddc84; }
+      .pipe li + li { padding-left: 18px; border-left: 1px solid #1f2b45; }
+      .pipe b { display: block; font-family: "Instrument Sans", sans-serif; font-weight: 600; color: #fff; font-size: 17px; margin-bottom: 6px; }
+      .pipe span { display: block; font-size: 15px; color: #b8c2d6; line-height: 1.45; }
+
+      /* makeshapes */
+      .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin-top: 16px; }
+      .video { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--ink); }
+      .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .card .who { display: block; font-family: "Instrument Sans", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; }
+      .find .fr { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .find .fr b { font-family: "Instrument Sans", sans-serif; font-size: 30px; font-weight: 600; color: var(--blue); line-height: 1; letter-spacing: -0.03em; }
+      .find .fr span { font-size: 16px; }
+
+      /* websites */
+      .sites { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+      .site { background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+      .site img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+      .site div { padding: 18px 22px 22px; }
+      .site h3 a { text-decoration: none; }
+      .site h3 a:hover { color: var(--blue); text-decoration: underline; }
+      .site p { font-size: 16px; color: var(--slate); margin: 6px 0 10px; }
+      .site .url { font-family: "Instrument Sans", sans-serif; font-size: 14px; font-weight: 600; color: var(--blue); text-decoration: none; }
+      .site .url:hover { text-decoration: underline; }
+
+      /* ── cta + footer, as on the home page ───────────────────────────────── */
+      .cta { padding: 88px 0 0; text-align: center; border-top: 1px solid var(--line); }
+      .cta h2 { font-size: clamp(30px, 4.4vw, 46px); font-weight: 600; margin-bottom: 8px; }
+      .cta .hand { display: block; font-size: clamp(22px, 2.8vw, 28px); color: var(--slate); margin-bottom: 22px; }
+      .cta p { color: var(--slate); margin: 0 auto 30px; max-width: 46ch; }
+      .cta .btn { font-size: 16px; padding: 15px 26px; }
+      .cta-alt { margin: 44px auto 0; font-size: 14.5px; color: var(--muted); }
+      .cta-alt a { color: var(--blue); text-decoration: none; }
+      .cta-alt a:hover { text-decoration: underline; }
+      .foot { border-top: 1px solid var(--line); margin-top: 70px; padding: 26px 0 36px; font-size: 14px; color: var(--slate); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px 28px; align-items: center; }
+      .foot-brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .foot nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+      .foot a { color: var(--blue); text-decoration: none; }
+      .foot a:hover { text-decoration: underline; }
+
+      @media (max-width: 720px) {
+        .btn { padding: 10px 16px; font-size: 14px; }
+        .dec .row, .dec .lbl { grid-template-columns: minmax(0, 1fr); }
+        .dec .arr { transform: rotate(90deg); height: 20px; }
+        .dec .lbl span:nth-child(n + 2) { display: none; }
+        .result { grid-template-columns: minmax(0, 1fr); }
+        .role { grid-template-columns: minmax(0, 1fr); }
+      }
+      @media (max-width: 600px) {
+        .wrap { padding: 0 20px; }
+        .steps { grid-template-columns: minmax(0, 1fr); border-top: 0; border-left: 3px solid var(--blue); padding-left: 20px; }
+        .steps li { padding: 0 0 18px; }
+        .steps li::before { top: 4px; left: -29px; }
+        .pipe li + li { padding-left: 0; border-left: 0; }
+      }
+      @media (max-width: 480px) {
+        .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .shots figure:last-child { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+      @media print {
+        .jump, .hero:before { display: none !important; }
+        body { background: #fff; font-size: 12pt; }
+        .sec { break-before: page; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="brand">
+      <div class="wrap">
+        <a class="mark" href="/"
+          ><img class="logo" src="/img/shaloha-mark.svg" width="522" height="248" alt="" aria-hidden="true" />Cody Iddings</a
+        >
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Selected work</p>
+          <h1>Products I've taken from <em>idea to launch</em></h1>
+          <p class="lede">
+            Three products I designed from the first idea through to launch, and a few recent websites. Each one covers
+            the problem, how it changed along the way, and what it looks like today.
+          </p>
+          <ul class="toc">
+            <li><a href="#background"><b>Background</b><span>Roles and skills</span></a></li>
+            <li><a href="#sharetank"><b>Sharetank</b><span>Z Energy: designing for decisions</span></a></li>
+            <li><a href="#wavewire"><b>Wave Wire</b><span>An iOS app from scratch: look, feel and automation</span></a></li>
+            <li><a href="#makeshapes"><b>Makeshapes</b><span>Co-founder: brand, product and a recent redesign</span></a></li>
+            <li><a href="#websites"><b>Websites</b><span>Recent visual work</span></a></li>
+          </ul>
+        </div>
+      </header>
+
+      <nav class="jump" aria-label="Sections">
+        <div class="wrap">
+          <a href="#background">Background</a><a href="#sharetank">Sharetank</a><a href="#wavewire">Wave Wire</a
+          ><a href="#makeshapes">Makeshapes</a><a href="#websites">Websites</a>
+        </div>
+      </nav>
+
+      <!-- ── background ─────────────────────────────────────────────────── -->
+      <section class="sec" id="background" aria-labelledby="bg-h">
+        <div class="wrap grid2">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2 class="sec-title" id="bg-h">A designer who works in product and still ships code</h2>
+            <p class="lede">
+              I started in print as an assistant art director at Surfer Magazine. Since then I've designed digital
+              products in California and New Zealand. Today I'm Co-CEO of Makeshapes, a company I co-founded.
+            </p>
+            <ul class="tags">
+              <li>Product strategy</li><li>UX research &amp; testing</li><li>Interaction &amp; visual design</li
+              ><li>Design systems</li><li>Figma</li><li>Prototyping</li><li>Brand</li><li>SwiftUI &amp; React</li
+              ><li>AI &amp; automation</li>
+            </ul>
+          </div>
+          <div>
+            <div class="roles" id="roles"></div>
+            <p class="small" style="margin-top: 14px">Based in New Braunfels, Texas since 2022. Grew up on Kauaʻi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── sharetank ──────────────────────────────────────────────────── -->
+      <section class="sec" id="sharetank" aria-labelledby="st-h">
+        <div class="wrap">
+          <div class="grid2" style="align-items: center">
+            <div>
+              <p class="eyebrow">Z Energy · New Zealand · Experience Design Lead</p>
+              <h2 class="sec-title" id="st-h">Sharetank: designing for decisions</h2>
+              <p class="lede">
+                Customers pre-buy fuel in the Z App at the lowest price in their area, then share it with family or
+                employees.
+              </p>
+              <p style="margin-top: 18px">
+                Buying petrol is a reactive habit. You see the warning light or a price board and pull in. Sharetank
+                asked people to buy fuel ahead of time, sometimes hundreds of dollars at once, often from their couch.
+                That only works if each new decision feels easy and safe. So we designed it around the decisions
+                people would face.
+              </p>
+              <ul class="tags">
+                <li>Design sprints</li><li>Customer interviews</li><li>Prototyping</li><li>User testing</li
+                ><li>MVP definition</li><li>Pricing experiments</li>
+              </ul>
+            </div>
+            <figure>
+              <img class="shot" src="img/st-solution.jpg" alt="Sharetank in the Z App: the Top up screen with a $327.87 purchase and +5 bonus litres, and the My Sharetank screen with a 100 L balance" />
+              <figcaption class="cap">Top up and My Sharetank, as shipped in the Z App (2020)</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="sub">From an intern's idea to a shipped product</h3>
+          <ol class="steps" id="steps"></ol>
+
+          <h3 class="sub" style="margin-bottom: 8px">Three decisions we designed for</h3>
+          <p class="muted">
+            Each one replaces a decision drivers already made at the pump with a new one that gives them more control.
+          </p>
+          <div class="dec">
+            <div class="lbl"><span>The old decision, at the pump</span><span></span><span>The new decision, and how we made it easier</span></div>
+            <div class="dec" id="decs"></div>
+          </div>
+
+          <h3 class="sub">What we learned, and what changed</h3>
+          <div class="cards" id="rbt"></div>
+
+          <div class="grid2" style="margin-top: clamp(48px, 6vw, 72px); align-items: center">
+            <div class="card result">
+              <div class="big">~50%</div>
+              <div>
+                <b>more fuel bought by customers offered bonus litres.</b>
+                <p class="small" style="margin: 4px 0 0">
+                  In the beta, half of customers got free litres for buying more and half got nothing.
+                </p>
+                <div class="bars" aria-hidden="true">
+                  <div class="bar"><span>No reward</span><div style="width: 66%"></div></div>
+                  <div class="bar"><span>Bonus litres</span><div class="on" style="width: 100%"></div></div>
+                </div>
+              </div>
+            </div>
+            <blockquote class="q">
+              "A friend told me about Sharetank and showed me how to use it on the App. I did it there and then. Put
+              $150 on Sharetank. I reckon I've now told about twelve of my friends."
+              <cite>Sharetank customer, from research. Growth came by word of mouth rather than a big marketing campaign.</cite>
+            </blockquote>
+          </div>
+
+          <h3 class="sub" style="margin-bottom: 8px">In the Z App</h3>
+          <p class="muted">
+            Every fill shows what you saved. Activity in the app, a monthly savings email and a notification after each
+            redemption.
+          </p>
+          <figure style="margin-top: 18px">
+            <img class="shot" src="img/st-activity.jpg" alt="Sharetank activity screen with total saved and redeemed, a monthly savings email, and a notification reading: You have redeemed 37.6L of Z91 at Z Silverdale and saved $6.74" loading="lazy" />
+          </figure>
+          <figure style="margin-top: clamp(20px, 3vw, 32px)">
+            <img class="shot" src="img/st-journey.jpg" alt="Nine photos of the Sharetank journey: discover, understand, choose, top up, reward, redeem, save, share, review" loading="lazy" />
+            <figcaption class="cap">The whole journey, from finding out about Sharetank to sharing it and reviewing your savings</figcaption>
+          </figure>
+          <p style="margin-top: 22px">It was one of the fastest-growing products in Z's history.</p>
+          <p class="small" style="margin-top: 22px">
+            I wrote up this work as <i>Designing for Decisions</i>, the third article in a series on designing for
+            behaviour change, after
+            <a href="https://medium.com/z-innovation/designing-for-change-207bbbeabd11" style="color: var(--blue)">Designing for Change</a>
+            and
+            <a href="https://medium.com/z-innovation/designing-for-what-matters-8327ff8697c0" style="color: var(--blue)">Designing for What Matters</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── wave wire ──────────────────────────────────────────────────── -->
+      <section class="sec ww" id="wavewire" aria-labelledby="ww-h">
+        <div class="wrap">
+          <div class="grid2">
+            <div>
+              <p class="eyebrow">Wave Wire · my own product · 2025 to now</p>
+              <h2 class="sec-title" id="ww-h">An iPhone app built from scratch</h2>
+              <p class="lede">Set the swell, wind and tide you want at a spot. Your phone tells you when they line up.</p>
+              <p style="margin-top: 18px">
+                I built it for a friend and me, so we'd stop checking the forecast over and over. I did all of it:
+                product, design, the SwiftUI app, the backend and the alert engine. The goal was an app that does the
+                watching for you.
+              </p>
+              <ul class="tags">
+                <li>Product</li><li>iOS design</li><li>Design system</li><li>SwiftUI</li><li>Automation</li><li>AI</li>
+              </ul>
+            </div>
+            <div style="display: grid; gap: 16px">
+              <div class="card">
+                <h3>Look and feel</h3>
+                <p>
+                  A dark screen like an instrument panel. Readings are set in a monospaced font so numbers line up and
+                  scan at a glance. Every condition is graded with one colour, and haptics and motion confirm each action.
+                </p>
+                <div class="tiers"><span style="color: #e6c229">FAIR</span><span style="color: #3ddc84">GOOD</span><span style="color: #b56cff">EPIC</span></div>
+              </div>
+              <div class="card">
+                <h3>Its own design system</h3>
+                <p>
+                  The app's theme, type, spacing, shadows, haptics and animation live in their own Swift package, so
+                  every screen is built from the same parts. A plain-language copy guide keeps every word sounding like a
+                  friend at the spot: <span class="mono">"That's rare. Loosen a limit or two."</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="shots" style="margin-top: clamp(40px, 5vw, 60px)">
+            <figure><img src="img/ww-1-home.jpg" alt="Wave Wire dashboard showing one saved spot with wave height, energy and wind" loading="lazy" /><figcaption class="cap">Dashboard: every spot you follow, at a glance</figcaption></figure>
+            <figure><img src="img/ww-3-forecast.jpg" alt="Spot screen with swell, wind and energy readings and a tide chart" loading="lazy" /><figcaption class="cap">Spot: the forecast, plus a live tide curve</figcaption></figure>
+            <figure><img src="img/ww-4-alerts.jpg" alt="Alerts screen with Epic, Good and Fair condition slots" loading="lazy" /><figcaption class="cap">Alerts: say what fair, good and epic mean at this spot</figcaption></figure>
+          </div>
+
+          <h3 class="sub" style="color: #fff">The automation: how the app watches the surf</h3>
+          <ol class="pipe" id="pipe"></ol>
+          <p class="small" style="margin-top: 20px">
+            In testing: if you surf with an Apple Watch, the app notices the session and asks "Looks like you surfed
+            7–9am at Swamis. How was it?", with the conditions already filled in, then offers an alert for the next
+            time it's like that.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── makeshapes ─────────────────────────────────────────────────── -->
+      <section class="sec" id="makeshapes" aria-labelledby="ms-h" style="border-top: 0">
+        <div class="wrap">
+          <div class="grid2">
+            <div>
+              <p class="eyebrow">Makeshapes · co-founder &amp; Co-CEO · 2021 to now</p>
+              <h2 class="sec-title" id="ms-h">A team-learning platform I co-founded and designed</h2>
+            </div>
+            <div>
+              <p class="lede" style="margin-top: 0">
+                Makeshapes runs facilitated group learning sessions for large organisations around the world. One
+                screen at the front of the room, every person on their own phone.
+              </p>
+              <p style="margin-top: 18px">
+                I co-founded it with two friends. I designed the whole product in Figma first and worked closely with
+                our developers to build it. I also built the brand, the identity and the website. Today I'm Co-CEO,
+                and I lead product, design, security and compliance. I work mostly with Claude to write specs, build
+                prototypes and design systems, and open pull requests for our developer to review and merge.
+              </p>
+              <ul class="tags">
+                <li>Founder</li><li>Brand</li><li>Product design</li><li>Figma</li><li>Design system</li><li>Research</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub" style="margin-bottom: 8px">The Creator app</h3>
+          <p class="muted">
+            Where our customers build their experiences. You lay out sections and activities on an agenda and set what
+            the group screen and each learner's phone will show.
+          </p>
+          <figure style="margin-top: 18px">
+            <img class="shot" src="img/ms-creator-poll.jpg" alt="Creator app editing a poll: the agenda on the left, the group canvas and learner device in the middle, time, audio and visualisation options on the right" loading="lazy" />
+            <figcaption class="cap">Editing a poll: the agenda, the group screen and the learner's phone, and the activity's timing, audio and chart type.</figcaption>
+          </figure>
+          <div class="two">
+            <figure>
+              <img class="shot" src="img/ms-creator-brief.jpg" alt="Experience brief with host capability, environment and learning objectives" loading="lazy" />
+              <figcaption class="cap">The brief at the top of every experience: who leads it, where it runs and what learners should be able to do.</figcaption>
+            </figure>
+            <figure>
+              <img class="shot" src="img/ms-creator-translate.jpg" alt="Translation page showing English and French (Canada) side by side" loading="lazy" />
+              <figcaption class="cap">The translation page: every field beside its translation, so one experience runs in several languages.</figcaption>
+            </figure>
+          </div>
+          <p class="small" style="margin-top: 12px">Example content.</p>
+
+          <h3 class="sub" style="margin-bottom: 8px">The Experience app</h3>
+          <p class="muted">
+            A host runs the session from the group screen at the front of the room, and everyone joins and answers on
+            their own phone.
+          </p>
+          <div class="video" style="margin-top: 18px">
+            <iframe
+              src="https://player.vimeo.com/video/943502538?h=740f299661&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1"
+              title="How to host a Makeshapes experience"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="cap">How to host a Makeshapes experience (2:44)</p>
+
+          <h3 class="sub">One session, three screens</h3>
+          <div class="cards" id="surf"></div>
+
+          <div class="grid2" style="margin-top: clamp(48px, 6vw, 72px)">
+            <div>
+              <h3 style="margin-bottom: 12px">The recent redesign</h3>
+              <p>
+                This year I redesigned the Experience app, the part learners and hosts use in the room. It now follows
+                one design system shared with our Creator app. Each activity type is drawn for both screens, and for
+                when none, some or all of the group have answered. There are light, dark and default themes, and one
+                set of UX copy rules for both apps.
+              </p>
+              <p>
+                I worked through feedback from real sessions one item at a time. For example: a host who put a learner
+                on a break needed that learner to be told, the host's own phone was too busy, and long answers ran off
+                their cards.
+              </p>
+              <img class="shot" src="img/ms-2-activity-group-screen.jpg" alt="Group screen showing poll results as coloured bubbles sized by vote share" style="margin-top: 18px" loading="lazy" />
+            </div>
+            <div>
+              <h3 style="margin-bottom: 12px">Designing from how customers use it</h3>
+              <p>
+                Before changing how we guide people, I studied the structure of 171 experiences our customers built and
+                ran with their groups many times. I compared them with our own design advice.
+              </p>
+              <div class="find" id="find"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── websites ───────────────────────────────────────────────────── -->
+      <section class="sec" id="websites" aria-labelledby="web-h">
+        <div class="wrap">
+          <p class="eyebrow">Recent visual work</p>
+          <h2 class="sec-title" id="web-h">Websites</h2>
+          <ul class="sites" id="sites"></ul>
+        </div>
+      </section>
+
+      <section class="cta" id="book" aria-labelledby="book-h">
+        <div class="wrap">
+          <h2 id="book-h">Let's talk.</h2>
+          <span class="hand">Coffee, tacos, or a float down the Comal.</span>
+          <p>Happy to walk through any of this, or go deeper on the parts that fit what you're working on.</p>
+          <a class="btn" href="https://calendar.app.google/6Q5YchfLfgtDuWrA7">Book a call</a>
+          <p class="cta-alt">
+            Rather just email?
+            <a href="mailto:cody.a.iddings@gmail.com?subject=Product%20work">cody.a.iddings@gmail.com</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <div class="foot">
+        <span class="foot-brand"
+          ><img class="logo" src="/img/shaloha-mark.svg" width="522" height="248" alt="" aria-hidden="true" /><span
+            >Cody Iddings · New Braunfels, Texas · <span lang="haw">Kauaʻi at heart</span></span
+          ></span
+        >
+        <nav aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/#services">What I do</a>
+          <a href="#book">Contact</a>
+          <a href="https://www.linkedin.com/in/codyiddings" target="_blank" rel="noopener me">LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      {
+        const $ = (id) => document.getElementById(id);
+        const roles = [
+          ["Co-founder & Co-CEO", "Makeshapes · 2021 to now", 1],
+          ["Futures Portfolio Manager & Experience Design Lead", "Z Energy · New Zealand"],
+          ["Senior UX Designer", "Trade Me · New Zealand"],
+          ["Senior UX Designer & Team Lead", "Digital Telepathy · California"],
+          ["Graphic Designer", "BLVR · California"],
+          ["Assistant Art Director", "Surfer Magazine · California"],
+        ];
+        $("roles").innerHTML = roles.map(([r, w, n]) => `<div class="role${n ? " now" : ""}"><b>${r}</b><span>${w}</span></div>`).join("");
+
+        const steps = [
+          ["Nov 2012", "Z Fuelshop", "An MBA intern's concept, presented and shelved."],
+          ["Mar 2017", "PriceLock", "Came back in a Future of Loyalty design sprint, because customers kept complaining about fuel price swings."],
+          ["Oct 2017", "MyTank", "A 7-week app design sprint. Customers wanted it always on, and sharing mattered more than price."],
+          ["Nov 2017 – Jan 2018", "Sharetank", "User stories, flows and prototypes, then testing with drivers and small-business owners."],
+          ["Feb 2018", "Approved", "Left the innovation pipeline for development in the Z App. Launched as Sharetank."],
+        ];
+        $("steps").innerHTML = steps.map(([d, n, t]) => `<li><b>${d}</b><strong>${n}</strong><span>${t}</span></li>`).join("");
+
+        const decs = [
+          ["“Should I stop here for petrol, or can it wait?”", "“Should I try this new Sharetank thing?”", "Free litres to try it before buying, and growth through friends showing friends."],
+          ["“Do I fill the tank, or just put in $50?”", "“How much should I pre-buy, given the price and my budget?”", "The lowest price in your area, bonus litres for buying more, and one balance shared with family or staff."],
+          ["“Is this the best price today?”", "“Should I use my Sharetank today?”", "Your savings shown after each fill. If the pump is cheaper than your litres, the app tells you to save them for later."],
+        ];
+        $("decs").innerHTML = decs.map(([o, n, h]) => `<div class="row"><div class="q old">${o}</div><div class="arr">→</div><div class="q new">${n}<small>${h}</small></div></div>`).join("");
+
+        const rbt = [
+          ["#2e9d5b", "What people liked", ["Sharing fuel with family got the strongest reaction", "Auto top-up felt simple and effortless", "Business owners were interested, if it stayed simple to manage"]],
+          ["#e6a800", "What they asked for", ["Alerts when the price hits a number", "Monthly billing for small businesses, like a fuel card"]],
+          ["#e8452c", "What confused them, and what we changed", ["People think in dollars, not litres, so the purchase leads with dollars", "“MyTank” got confused with the tank in the car. Sharing fit buying in bulk, so it became Sharetank", "Separate family and business tanks made it overwhelming, so the MVP has one", "Copy rewritten around not having to worry about price"]],
+        ];
+        $("rbt").innerHTML = rbt.map(([c, t, l]) => `<div class="card"><h3><span class="dot" style="background:${c}"></span>${t}</h3><ul>${l.map((x) => `<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+        const pipe = [
+          ["Read the ocean", "Live readings from NOAA buoys and tide stations, plus a marine forecast for every spot."],
+          ["Pick the right buoy", "The closest buoy isn't always the right one. The app scores buoys on the swell's path (60%) as well as distance (40%)."],
+          ["Check every hour", "An alert job runs each hour during daylight at each spot and compares conditions with every member's fair, good and epic settings."],
+          ["Write it like a friend", "AI writes each alert in plain words from the numbers that matched."],
+          ["Tell you", "A push notification and an email."],
+        ];
+        $("pipe").innerHTML = pipe.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join("");
+
+        const surf = [
+          ["Group screen", "The front of the room", "Shown on a TV or shared in Teams. Carries the content and the group's results, readable from the back of the room."],
+          ["Learner's phone", "Everyone in the room", "Shows only what this person does next: join with a QR code, answer, vote, add a note."],
+          ["Host remote", "The facilitator", "Runs the session from their own phone: next activity, pause, breaks, who's still answering, notes."],
+        ];
+        $("surf").innerHTML = surf.map(([t, w, d]) => `<div class="card"><span class="who">${w}</span><h3>${t}</h3><p style="margin-top:6px">${d}</p></div>`).join("");
+
+        const find = [
+          ["4 in 5", "sections open with a short video or other media, which matched our advice."],
+          ["71%", "of experiences use spoken audio. It carries the facilitation, but it's rarely the content itself."],
+          ["1 in 3", "sections collect answers and never discuss them, so playing answers back to the group is an easy win to nudge people toward."],
+          ["34 min", "is the typical experience: 5 sections and 18 activities, longer than our own “3–5 chapters” advice."],
+        ];
+        $("find").innerHTML = find.map(([n, t]) => `<div class="fr"><b>${n}</b><span>${t}</span></div>`).join("");
+
+        const sites = [
+          ["Makeshapes", "https://makeshapes.com/", "makeshapes.com", "site-makeshapes.jpg", "The Makeshapes brand and marketing site.", "Makeshapes home page: Group learning delivery for the modern workplace"],
+          ["Red Door Taxes", "https://www.reddoortaxes.com/", "reddoortaxes.com", "site-reddoor.jpg", "A tax and bookkeeping firm in New Braunfels.", "Red Door Taxes home page: Tax preparation, bookkeeping, and planning in New Braunfels"],
+          ["Packery Surf Cam", "https://packerysurfcam.com/", "packerysurfcam.com", "site-packery-surf.jpg", "A live surf cam, daily surf report and local guide for North Padre Island.", "Packery Surf Cam: Coastal Bend surfing page with Uncle Greg's surf report"],
+        ];
+        $("sites").innerHTML = sites
+          .map(
+            ([n, u, d, img, t, alt]) =>
+              `<li class="site"><a href="${u}" tabindex="-1" aria-hidden="true"><img src="img/${img}" width="1600" height="1000" alt="" loading="lazy"></a><div><h3><a href="${u}">${n}</a></h3><p>${t}</p><a class="url" href="${u}" aria-label="${alt}, ${d}">${d} ↗</a></div></li>`,
+          )
+          .join("");
+      }
+    </script>
+  </body>
+</html>
