@@ -183,8 +183,6 @@
         -webkit-box-decoration-break: clone;
         box-decoration-break: clone;
       }
-      .toc { list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
-      .toc a {
         display: block;
         height: 100%;
         text-decoration: none;
@@ -194,10 +192,9 @@
         padding: 16px 18px;
         transition: border-color 0.18s ease, transform 0.18s ease;
       }
-      .toc a:hover { border-color: var(--blue); transform: translateY(-1px); }
-      .toc b { display: block; font-family: "Instrument Sans", sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -0.02em; }
-      .toc span { display: block; font-size: 15px; color: var(--slate); line-height: 1.4; margin-top: 2px; }
 
+      .hero { padding-bottom: 8px; }
+      .sec.bg { border-top: 0; padding-top: 40px; }
       /* sticky section links */
       .jump { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
       .jump .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-top: 8px; padding-bottom: 8px; }
@@ -346,31 +343,18 @@
     <main id="main">
       <header class="hero">
         <div class="wrap">
-          <p class="eyebrow">Selected work</p>
-          <h1>Products I've taken from <em>idea to launch</em></h1>
+          <p class="eyebrow">Portfolio</p>
+          <h1>Selected <em>product work</em></h1>
           <p class="lede">
-            Three products I designed from the first idea through to launch, and a few recent websites. Each one covers
-            the problem, how it changed along the way, and what it looks like today.
+            Three products I designed and launched, each with the problem, how it changed along the way and what it
+            looks like today. Then a few recent websites.
           </p>
-          <ul class="toc">
-            <li><a href="#background"><b>Background</b><span>Roles and skills</span></a></li>
-            <li><a href="#sharetank"><b>Sharetank</b><span>Z Energy: designing for decisions</span></a></li>
-            <li><a href="#wavewire"><b>Wave Wire</b><span>An iOS app from scratch: look, feel and automation</span></a></li>
-            <li><a href="#makeshapes"><b>Makeshapes</b><span>Co-founder: brand, product and a recent redesign</span></a></li>
-            <li><a href="#websites"><b>Websites</b><span>Recent visual work</span></a></li>
-          </ul>
         </div>
       </header>
 
-      <nav class="jump" aria-label="Sections">
-        <div class="wrap">
-          <a href="#background">Background</a><a href="#sharetank">Sharetank</a><a href="#wavewire">Wave Wire</a
-          ><a href="#makeshapes">Makeshapes</a><a href="#websites">Websites</a>
-        </div>
-      </nav>
 
       <!-- ── background ─────────────────────────────────────────────────── -->
-      <section class="sec" id="background" aria-labelledby="bg-h">
+      <section class="sec bg" id="background" aria-labelledby="bg-h">
         <div class="wrap grid2">
           <div>
             <p class="eyebrow">Background</p>
@@ -392,8 +376,161 @@
         </div>
       </section>
 
+      <nav class="jump" aria-label="Sections">
+        <div class="wrap">
+          <a href="#makeshapes">Makeshapes</a><a href="#wavewire">Wave Wire</a><a href="#sharetank">Sharetank</a
+          ><a href="#websites">Websites</a>
+        </div>
+      </nav>
+
+      <!-- ── makeshapes ─────────────────────────────────────────────────── -->
+      <section class="sec" id="makeshapes" aria-labelledby="ms-h">
+        <div class="wrap">
+          <div class="grid2">
+            <div>
+              <p class="eyebrow">Makeshapes · co-founder &amp; Co-CEO · 2021 to now</p>
+              <h2 class="sec-title" id="ms-h">A team-learning platform I co-founded and designed</h2>
+            </div>
+            <div>
+              <p class="lede" style="margin-top: 0">
+                Makeshapes runs facilitated group learning sessions for large organisations around the world. One
+                screen at the front of the room, every person on their own phone.
+              </p>
+              <p style="margin-top: 18px">
+                I co-founded it with two friends. I designed the whole product in Figma first and worked closely with
+                our developers to build it. I also built the brand and the website. Today I'm Co-CEO,
+                and I lead product, design, security and compliance. I work mostly with Claude to write specs, build
+                prototypes and design systems, and open pull requests for our developer to review and merge.
+              </p>
+              <ul class="tags">
+                <li>Founder</li><li>Brand</li><li>Product design</li><li>Figma</li><li>Design system</li><li>Research</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub" style="margin-bottom: 8px">The Creator app</h3>
+          <p class="muted">
+            This is where our customers build their experiences. You lay out sections and activities on an agenda and set what
+            the group screen and each learner's phone will show.
+          </p>
+          <figure style="margin-top: 18px">
+            <img class="shot" src="img/ms-creator-poll.jpg" alt="Creator app editing a poll: the agenda on the left, the group canvas and learner device in the middle, time, audio and visualisation options on the right" loading="lazy" />
+            <figcaption class="cap">Editing a poll: the agenda, the group screen and the learner's phone, and the activity's timing, audio and chart type.</figcaption>
+          </figure>
+          <div class="two">
+            <figure>
+              <img class="shot" src="img/ms-creator-brief.jpg" alt="Experience brief with host capability, environment and learning objectives" loading="lazy" />
+              <figcaption class="cap">The brief at the top of every experience: who leads it, where it runs and what learners should be able to do.</figcaption>
+            </figure>
+            <figure>
+              <img class="shot" src="img/ms-creator-translate.jpg" alt="Translation page showing English and French (Canada) side by side" loading="lazy" />
+              <figcaption class="cap">The translation page: every field beside its translation, so one experience runs in several languages.</figcaption>
+            </figure>
+          </div>
+          <p class="small" style="margin-top: 12px">Example content.</p>
+
+          <h3 class="sub" style="margin-bottom: 8px">The Experience app</h3>
+          <p class="muted">
+            A host runs the session from the group screen at the front of the room, and everyone joins and answers on
+            their own phone.
+          </p>
+          <div class="video" style="margin-top: 18px">
+            <iframe
+              src="https://player.vimeo.com/video/943502538?h=740f299661&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1"
+              title="How to host a Makeshapes experience"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="cap">How to host a Makeshapes experience (2:44)</p>
+
+          <h3 class="sub">One session, three screens</h3>
+          <div class="cards" id="surf"></div>
+
+          <div class="grid2" style="margin-top: clamp(48px, 6vw, 72px)">
+            <div>
+              <h3 style="margin-bottom: 12px">The recent redesign</h3>
+              <p>
+                This year I redesigned the Experience app, the part learners and hosts use in the room. It now follows
+                one design system shared with our Creator app. Each activity type is drawn for both screens, and for
+                when none, some or all of the group have answered. There are light, dark and default themes, and one
+                set of UX copy rules for both apps.
+              </p>
+              <p>
+                I worked through feedback from real sessions one item at a time. For example: a host who put a learner
+                on a break needed that learner to be told, the host's own phone was too busy, and long answers ran off
+                their cards.
+              </p>
+              <img class="shot" src="img/ms-2-activity-group-screen.jpg" alt="Group screen showing poll results as coloured bubbles sized by vote share" style="margin-top: 18px" loading="lazy" />
+            </div>
+            <div>
+              <h3 style="margin-bottom: 12px">Designing from how customers use it</h3>
+              <p>
+                Before changing how we guide people, I studied the structure of 171 experiences our customers built and
+                ran with their groups many times. I compared them with our own design advice.
+              </p>
+              <div class="find" id="find"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── wave wire ──────────────────────────────────────────────────── -->
+      <section class="sec ww" id="wavewire" aria-labelledby="ww-h">
+        <div class="wrap">
+          <div class="grid2">
+            <div>
+              <p class="eyebrow">Wave Wire · my own product · 2025 to now</p>
+              <h2 class="sec-title" id="ww-h">An iPhone app built from scratch</h2>
+              <p class="lede">Set the swell, wind and tide you want at a spot. Your phone tells you when they line up.</p>
+              <p style="margin-top: 18px">
+                I built it for a friend and me, so we'd stop checking the forecast over and over. I did all of it:
+                product, design, the SwiftUI app, the backend and the alert engine. The goal was an app that does the
+                watching for you.
+              </p>
+              <ul class="tags">
+                <li>Product</li><li>iOS design</li><li>Design system</li><li>SwiftUI</li><li>Automation</li><li>AI</li>
+              </ul>
+            </div>
+            <div style="display: grid; gap: 16px">
+              <div class="card">
+                <h3>Look and feel</h3>
+                <p>
+                  A dark screen like an instrument panel. Readings are set in a monospaced font so numbers line up and
+                  scan at a glance. Every condition is graded with one colour, and haptics and motion confirm each action.
+                </p>
+                <div class="tiers"><span style="color: #e6c229">FAIR</span><span style="color: #3ddc84">GOOD</span><span style="color: #b56cff">EPIC</span></div>
+              </div>
+              <div class="card">
+                <h3>Its own design system</h3>
+                <p>
+                  The app's theme, type, spacing, shadows, haptics and animation live in their own Swift package, so
+                  every screen is built from the same parts. A plain-language copy guide keeps every word sounding like a
+                  friend at the spot: <span class="mono">"That's rare. Loosen a limit or two."</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="shots" style="margin-top: clamp(40px, 5vw, 60px)">
+            <figure><img src="img/ww-1-home.jpg" alt="Wave Wire dashboard showing one saved spot with wave height, energy and wind" loading="lazy" /><figcaption class="cap">Dashboard: every spot you follow, at a glance</figcaption></figure>
+            <figure><img src="img/ww-3-forecast.jpg" alt="Spot screen with swell, wind and energy readings and a tide chart" loading="lazy" /><figcaption class="cap">Spot: the forecast, plus a live tide curve</figcaption></figure>
+            <figure><img src="img/ww-4-alerts.jpg" alt="Alerts screen with Epic, Good and Fair condition slots" loading="lazy" /><figcaption class="cap">Alerts: say what fair, good and epic mean at this spot</figcaption></figure>
+          </div>
+
+          <h3 class="sub" style="color: #fff">The automation: how the app watches the surf</h3>
+          <ol class="pipe" id="pipe"></ol>
+          <p class="small" style="margin-top: 20px">
+            In testing: if you surf with an Apple Watch, the app notices the session and asks "Looks like you surfed
+            7–9am at Swamis. How was it?", with the conditions already filled in, then offers an alert for the next
+            time it's like that.
+          </p>
+        </div>
+      </section>
+
       <!-- ── sharetank ──────────────────────────────────────────────────── -->
-      <section class="sec" id="sharetank" aria-labelledby="st-h">
+      <section class="sec" id="sharetank" aria-labelledby="st-h" style="border-top: 0">
         <div class="wrap">
           <div class="grid2" style="align-items: center">
             <div>
@@ -476,152 +613,6 @@
             and
             <a href="https://medium.com/z-innovation/designing-for-what-matters-8327ff8697c0" style="color: var(--blue)">Designing for What Matters</a>.
           </p>
-        </div>
-      </section>
-
-      <!-- ── wave wire ──────────────────────────────────────────────────── -->
-      <section class="sec ww" id="wavewire" aria-labelledby="ww-h">
-        <div class="wrap">
-          <div class="grid2">
-            <div>
-              <p class="eyebrow">Wave Wire · my own product · 2025 to now</p>
-              <h2 class="sec-title" id="ww-h">An iPhone app built from scratch</h2>
-              <p class="lede">Set the swell, wind and tide you want at a spot. Your phone tells you when they line up.</p>
-              <p style="margin-top: 18px">
-                I built it for a friend and me, so we'd stop checking the forecast over and over. I did all of it:
-                product, design, the SwiftUI app, the backend and the alert engine. The goal was an app that does the
-                watching for you.
-              </p>
-              <ul class="tags">
-                <li>Product</li><li>iOS design</li><li>Design system</li><li>SwiftUI</li><li>Automation</li><li>AI</li>
-              </ul>
-            </div>
-            <div style="display: grid; gap: 16px">
-              <div class="card">
-                <h3>Look and feel</h3>
-                <p>
-                  A dark screen like an instrument panel. Readings are set in a monospaced font so numbers line up and
-                  scan at a glance. Every condition is graded with one colour, and haptics and motion confirm each action.
-                </p>
-                <div class="tiers"><span style="color: #e6c229">FAIR</span><span style="color: #3ddc84">GOOD</span><span style="color: #b56cff">EPIC</span></div>
-              </div>
-              <div class="card">
-                <h3>Its own design system</h3>
-                <p>
-                  The app's theme, type, spacing, shadows, haptics and animation live in their own Swift package, so
-                  every screen is built from the same parts. A plain-language copy guide keeps every word sounding like a
-                  friend at the spot: <span class="mono">"That's rare. Loosen a limit or two."</span>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="shots" style="margin-top: clamp(40px, 5vw, 60px)">
-            <figure><img src="img/ww-1-home.jpg" alt="Wave Wire dashboard showing one saved spot with wave height, energy and wind" loading="lazy" /><figcaption class="cap">Dashboard: every spot you follow, at a glance</figcaption></figure>
-            <figure><img src="img/ww-3-forecast.jpg" alt="Spot screen with swell, wind and energy readings and a tide chart" loading="lazy" /><figcaption class="cap">Spot: the forecast, plus a live tide curve</figcaption></figure>
-            <figure><img src="img/ww-4-alerts.jpg" alt="Alerts screen with Epic, Good and Fair condition slots" loading="lazy" /><figcaption class="cap">Alerts: say what fair, good and epic mean at this spot</figcaption></figure>
-          </div>
-
-          <h3 class="sub" style="color: #fff">The automation: how the app watches the surf</h3>
-          <ol class="pipe" id="pipe"></ol>
-          <p class="small" style="margin-top: 20px">
-            In testing: if you surf with an Apple Watch, the app notices the session and asks "Looks like you surfed
-            7–9am at Swamis. How was it?", with the conditions already filled in, then offers an alert for the next
-            time it's like that.
-          </p>
-        </div>
-      </section>
-
-      <!-- ── makeshapes ─────────────────────────────────────────────────── -->
-      <section class="sec" id="makeshapes" aria-labelledby="ms-h" style="border-top: 0">
-        <div class="wrap">
-          <div class="grid2">
-            <div>
-              <p class="eyebrow">Makeshapes · co-founder &amp; Co-CEO · 2021 to now</p>
-              <h2 class="sec-title" id="ms-h">A team-learning platform I co-founded and designed</h2>
-            </div>
-            <div>
-              <p class="lede" style="margin-top: 0">
-                Makeshapes runs facilitated group learning sessions for large organisations around the world. One
-                screen at the front of the room, every person on their own phone.
-              </p>
-              <p style="margin-top: 18px">
-                I co-founded it with two friends. I designed the whole product in Figma first and worked closely with
-                our developers to build it. I also built the brand, the identity and the website. Today I'm Co-CEO,
-                and I lead product, design, security and compliance. I work mostly with Claude to write specs, build
-                prototypes and design systems, and open pull requests for our developer to review and merge.
-              </p>
-              <ul class="tags">
-                <li>Founder</li><li>Brand</li><li>Product design</li><li>Figma</li><li>Design system</li><li>Research</li>
-              </ul>
-            </div>
-          </div>
-
-          <h3 class="sub" style="margin-bottom: 8px">The Creator app</h3>
-          <p class="muted">
-            Where our customers build their experiences. You lay out sections and activities on an agenda and set what
-            the group screen and each learner's phone will show.
-          </p>
-          <figure style="margin-top: 18px">
-            <img class="shot" src="img/ms-creator-poll.jpg" alt="Creator app editing a poll: the agenda on the left, the group canvas and learner device in the middle, time, audio and visualisation options on the right" loading="lazy" />
-            <figcaption class="cap">Editing a poll: the agenda, the group screen and the learner's phone, and the activity's timing, audio and chart type.</figcaption>
-          </figure>
-          <div class="two">
-            <figure>
-              <img class="shot" src="img/ms-creator-brief.jpg" alt="Experience brief with host capability, environment and learning objectives" loading="lazy" />
-              <figcaption class="cap">The brief at the top of every experience: who leads it, where it runs and what learners should be able to do.</figcaption>
-            </figure>
-            <figure>
-              <img class="shot" src="img/ms-creator-translate.jpg" alt="Translation page showing English and French (Canada) side by side" loading="lazy" />
-              <figcaption class="cap">The translation page: every field beside its translation, so one experience runs in several languages.</figcaption>
-            </figure>
-          </div>
-          <p class="small" style="margin-top: 12px">Example content.</p>
-
-          <h3 class="sub" style="margin-bottom: 8px">The Experience app</h3>
-          <p class="muted">
-            A host runs the session from the group screen at the front of the room, and everyone joins and answers on
-            their own phone.
-          </p>
-          <div class="video" style="margin-top: 18px">
-            <iframe
-              src="https://player.vimeo.com/video/943502538?h=740f299661&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1"
-              title="How to host a Makeshapes experience"
-              allow="autoplay; fullscreen; picture-in-picture"
-              allowfullscreen
-              loading="lazy"
-            ></iframe>
-          </div>
-          <p class="cap">How to host a Makeshapes experience (2:44)</p>
-
-          <h3 class="sub">One session, three screens</h3>
-          <div class="cards" id="surf"></div>
-
-          <div class="grid2" style="margin-top: clamp(48px, 6vw, 72px)">
-            <div>
-              <h3 style="margin-bottom: 12px">The recent redesign</h3>
-              <p>
-                This year I redesigned the Experience app, the part learners and hosts use in the room. It now follows
-                one design system shared with our Creator app. Each activity type is drawn for both screens, and for
-                when none, some or all of the group have answered. There are light, dark and default themes, and one
-                set of UX copy rules for both apps.
-              </p>
-              <p>
-                I worked through feedback from real sessions one item at a time. For example: a host who put a learner
-                on a break needed that learner to be told, the host's own phone was too busy, and long answers ran off
-                their cards.
-              </p>
-              <img class="shot" src="img/ms-2-activity-group-screen.jpg" alt="Group screen showing poll results as coloured bubbles sized by vote share" style="margin-top: 18px" loading="lazy" />
-            </div>
-            <div>
-              <h3 style="margin-bottom: 12px">Designing from how customers use it</h3>
-              <p>
-                Before changing how we guide people, I studied the structure of 171 experiences our customers built and
-                ran with their groups many times. I compared them with our own design advice.
-              </p>
-              <div class="find" id="find"></div>
-            </div>
-          </div>
         </div>
       </section>
 
